@@ -16,13 +16,19 @@ main{
 h1{
     text-align: center;
 }
-p{
-    text-align: center;
-}
+
 * {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
+}
+
+.featureShow{
+  margin: 5%;
+  
+}
+.aboutUs{
+  text-align: center;
 }
 
 /*header*/
@@ -53,6 +59,7 @@ header{
   width: auto;
 
 }
+
 
 .site-title {
   font-size: 1.2rem;
