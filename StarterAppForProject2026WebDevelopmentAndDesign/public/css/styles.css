@@ -80,5 +80,9 @@ footer{
 .productCard{
   text-align: center;
 }
+.contactForm{
+  max-width: 50%;
+  margin: 0 auto;
+}
 
 

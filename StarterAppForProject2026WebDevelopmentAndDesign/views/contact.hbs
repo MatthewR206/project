@@ -1,7 +1,23 @@
-<main>
-    <h1>Contact</h1>
-    <p>This is content on the contact page. 
-        This will be replaced with your own content when you create your contact page.
+<h1>Contact</h1>
+<div class="contactForm">
+  <p>Welcome! Fill out the form below to get in contact.</p>
 
-        </p>
-</main>
+  <form id="contact-form">
+    <input type="text" id="name" class="form-control mb-2" placeholder="First Name" required>
+    <input type="email" id="email" class="form-control mb-2" placeholder="Email" required>
+    <input type="tel" id="number" class="form-control mb-2" placeholder="Phone Number" required>
+    <textarea class="form-control mb-2" id="formTextArea" rows="3" placeholder="Enter your problem here..." required></textarea>
+    <button type="submit" class="btn btn-primary w-100">Submit</button>
+  </form>
+
+  <p id="form-message"></p>
+</div>
+
+<script>
+  document.getElementById('contact-form').addEventListener('submit', function (event) {
+    event.preventDefault();   // stop the page reloading
+    const name = document.getElementById('name').value;
+    // no real sending yet - that needs a server
+    document.getElementById('form-message').textContent = 'Thank you for contacting us, ' + name + ' we will be in touch as soon as possible!';
+  });
+</script>
