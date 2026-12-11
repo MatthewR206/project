@@ -1,0 +1,54 @@
+
+<div class="container">
+  <h1>Checkout</h1>
+ 
+  <h2>Your order</h2>
+  <ul class="list-group mb-3" id="order-list"></ul>
+  <p>Total: <strong id="order-total"></strong></p>
+ 
+  <h2>Your details</h2>
+  <form id="checkout-form">
+    <input type="text" class="form-control mb-2" placeholder="Name" required>
+    <input type="email" class="form-control mb-2" placeholder="Email" required>
+    <input type="text" class="form-control mb-2" placeholder="Address" required>
+    <button type="submit" class="btn btn-primary">Place order</button>
+  </form>
+ 
+  <p id="thanks"></p>
+</div>
+ 
+<script>
+  // wait for the page and cart.js to load
+  document.addEventListener('DOMContentLoaded', function () {
+ 
+    // get the products from the server
+    fetch('/api/products')
+      .then(function (response) { return response.json(); })
+      .then(function (products) {
+ 
+        const cart = getCart();   // from cart.js
+        let total = 0;
+ 
+        // go through each item in the cart and add a line to the list
+        cart.forEach(function (item) {
+          const product = products.find(function (p) { return p.id === item.id; });
+          if (product) {
+            document.getElementById('order-list').innerHTML +=
+              '<li class="list-group-item">' + product.name + ' x ' + item.qty + '</li>';
+            total = total + product.price * item.qty;
+          }
+        });
+ 
+        document.getElementById('order-total').textContent = euro(total);   // from cart.js
+      });
+ 
+    // when the form is submitted
+    document.getElementById('checkout-form').addEventListener('submit', function (event) {
+      event.preventDefault();   // stop the page reloading
+      clearCart();              // from cart.js
+      document.getElementById('thanks').textContent = 'Thanks! Your order has been placed.';
+    });
+ 
+  });
+</script>
+ 
