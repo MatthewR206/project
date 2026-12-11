@@ -1,0 +1,21 @@
+
+<div class="container" style="max-width: 400px;">
+  <h1>Login</h1>
+ 
+  <form id="login-form">
+    <input type="email" id="email" class="form-control mb-2" placeholder="Email" required>
+    <input type="password" id="password" class="form-control mb-2" placeholder="Password" required>
+    <button type="submit" class="btn btn-primary w-100">Log in</button>
+  </form>
+ 
+  <p id="login-message"></p>
+</div>
+ 
+<script>
+  document.getElementById('login-form').addEventListener('submit', function (event) {
+    event.preventDefault();   // stop the page reloading
+    const email = document.getElementById('email').value;
+    // no real checking yet - that needs a server and a database
+    document.getElementById('login-message').textContent = 'Welcome, ' + email + '!';
+  });
+</script>

@@ -136,4 +136,9 @@ app.listen(PORT, (error) => {
   console.log(`Server is running on http://localhost:${PORT}`);
 });
 
-
+// login route
+app.get('/login', (req, res) => {
+  const state = { login: true };
+  const head = { title: 'Login' };
+  res.render('login', { state, head });
+});

@@ -74,8 +74,11 @@ header{
 footer{
     background-color: darkgrey;
     width: 100%;
+    text-align: center;
 }
 
-
+.productCard{
+  text-align: center;
+}
 
 

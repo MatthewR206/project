@@ -1,14 +1,14 @@
 <main>
 
 
-  <article>
-    <img src="{{product.image}}" alt="{{product.alt}}" width="400">
+  <article class="productCard">
+    <img src="{{image}}" alt="{{alt}}" width="175">
     <h1>{{this.name}}</h1>
     <p>Category: {{this.category}}</p>
     <p>{{this.description}}</p>
-    <p>Price: {{euro product.price}} </p>
-    <p> New {{product.price}}</p>
-    <button type="button" data-add-to-cart="{{product.id}}">Add to cart</button>
+    <p>Price: {{euro price}} </p>
+    <a href="/product/{{id}}" class="btn btn-outline-primary">View product</a>
+    <button type="button" data-add-to-cart="{{id}}" class="btn btn-outline-primary">Add to cart</button>
     <p data-cart-message aria-live="polite"></p>
   </article>
 </main>
