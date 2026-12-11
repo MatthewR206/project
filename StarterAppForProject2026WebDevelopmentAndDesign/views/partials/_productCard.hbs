@@ -1,8 +1,10 @@
-<main>
-
 
   <article class="productCard">
-    <img src="{{image}}" alt="{{alt}}" width="175">
+
+    <img src="{{image}}" alt="{{alt}}" width="175"
+        srcset="{{imageSmall}} 400w, {{image}} 800w"
+        sizes="(min-width: 992px) 33vw, (min-width: 576px) 50vw, 100vw"
+        alt="{{alt}}" class="img-fluid"> <!--For srcset and sizes used for product images-->
     <h1>{{this.name}}</h1>
     <p>Category: {{this.category}}</p>
     <p>{{this.description}}</p>
@@ -11,4 +13,3 @@
     <button type="button" data-add-to-cart="{{id}}" class="btn btn-outline-primary">Add to cart</button>
     <p data-cart-message aria-live="polite"></p>
   </article>
-</main>
