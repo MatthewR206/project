@@ -8,8 +8,8 @@
     <a class="nav-item nav-link {{#if isLogin}}active{{/if}}" id="nav-login-tab" href="/login" role="tab">Login</a>
   </div>
 </nav>
-
-<script>
+<!-- creates highlights for whereever the user is-->
+<script> 
   document.addEventListener('DOMContentLoaded', () => {
     document.querySelectorAll('.nav-link').forEach(link => {
       const path = new URL(link.href, location.origin).pathname;

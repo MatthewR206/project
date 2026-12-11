@@ -6,6 +6,7 @@
     "description": "Experience an unforgettable night of electronic beats, flashing lights and non-stop dancing.",
     "price": 120,
     "image": "/images/products/neon_nights.png",
+    "imageSmall": "/images/products/neon_nights-400.png",
     "alt": "Placeholder image"
   },
   {
@@ -15,6 +16,7 @@
     "description": "Celebrate summer with live music, great vibes and amazing performances under the sun.",
     "price": 130.50,
     "image": "/images/products/summer_sounds.png",
+    "imageSmall": "/images/products/summer_sounds-400.png",
     "alt": "Placeholder image "
   },
   {
@@ -24,6 +26,7 @@
     "description": "Dance until late with top DJs, incredible sound and an electric atmosphere.",
     "price": 110,
     "image": "/images/products/midnight_madness.png",
+     "imageSmall": "/images/products/midnight_madness-400.png",
     "alt": "Placeholder image"
   },
   {
@@ -33,6 +36,7 @@
     "description": "Enjoy an exciting mix of pop and electronic music from talented live performers.",
     "price": 150.50,
     "image": "/images/products/electric_dreams.png",
+     "imageSmall": "/images/products/electric_dreams-400.png",
     "alt": "Placeholder image "
   },
   {
@@ -42,6 +46,7 @@
     "description": "Get ready for an explosive night of live rock music, loud guitars and incredible energy.",
     "price": 240.0,
     "image": "/images/products/rock_city.png",
+     "imageSmall": "/images/products/rock_city-400.png",
     "alt": "Placeholder image "
   },
   {
@@ -51,6 +56,7 @@
     "description": "Discover amazing indie and alternative artists at a festival full of music and good vibes.",
     "price": 150,
     "image": "/images/products/afterglow_festival.png",
+     "imageSmall": "/images/products/afterglow_festival-400.png",
     "alt": "Placeholder "
   }
 

@@ -2,7 +2,7 @@
 <div class="contactForm">
   <p>Welcome! Fill out the form below to get in contact.</p>
 
-  <form id="contact-form">
+  <form id="contact-form"> <!-- contact forms-->
     <input type="text" id="name" class="form-control mb-2" placeholder="First Name" required>
     <input type="email" id="email" class="form-control mb-2" placeholder="Email" required>
     <input type="tel" id="number" class="form-control mb-2" placeholder="Phone Number" required>
@@ -10,14 +10,14 @@
     <button type="submit" class="btn btn-primary w-100">Submit</button>
   </form>
 
-  <p id="form-message"></p>
+  <p id="form-message"></p><!-- sends message once user hits sumbit from javascript below-->
 </div>
 
 <script>
   document.getElementById('contact-form').addEventListener('submit', function (event) {
     event.preventDefault();   // stop the page reloading
     const name = document.getElementById('name').value;
-    // no real sending yet - that needs a server
+    //sends once user hits sumbit
     document.getElementById('form-message').textContent = 'Thank you for contacting us, ' + name + ' we will be in touch as soon as possible!';
   });
 </script>
