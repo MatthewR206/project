@@ -2,22 +2,27 @@
 <div class="contactForm">
   <p>Welcome! Fill out the form below to get in contact.</p>
 
-  <form id="contact-form"> <!-- contact forms-->
+  <form id="contact-form"> <!-- contact form -->
+    <label for="name" class="form-label">First Name</label>
     <input type="text" id="name" class="form-control mb-2" placeholder="First Name" required>
+
+    <label for="email" class="form-label">Email</label>
     <input type="email" id="email" class="form-control mb-2" placeholder="Email" required>
+
+    <label for="number" class="form-label">Phone Number</label>
     <input type="tel" id="number" class="form-control mb-2" placeholder="Phone Number" required>
+
+    <label for="formTextArea" class="form-label">Your message</label>
     <textarea class="form-control mb-2" id="formTextArea" rows="3" placeholder="Enter your problem here..." required></textarea>
+
     <button type="submit" class="btn btn-primary w-100">Submit</button>
   </form>
 
-  <p id="form-message"></p><!-- sends message once user hits sumbit from javascript below-->
+  <p id="form-message" aria-live="polite"></p><!-- shows a message once the user hits submit, from the javascript below -->
 </div>
 
 <script>
   document.getElementById('contact-form').addEventListener('submit', function (event) {
     event.preventDefault();   // stop the page reloading
     const name = document.getElementById('name').value;
-    //sends once user hits sumbit
-    document.getElementById('form-message').textContent = 'Thank you for contacting us, ' + name + ' we will be in touch as soon as possible!';
-  });
-</script>
+    // shows the thank you message once the user hits submit

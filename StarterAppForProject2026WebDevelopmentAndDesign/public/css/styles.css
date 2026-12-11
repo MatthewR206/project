@@ -1,51 +1,32 @@
-html{
-    margin: 0;
-    padding: 0;
-}
-body {
-    width: 100%;
-    margin: 0 auto;
-    padding: 0px;
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-}
-main{
-    flex:1
-}
-h1{
-    text-align: center;
-}
-
 * {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
 }
 
-.featureShow{
-  margin: 5%;
-  
-}
-.aboutUs{
-  text-align: center;
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
 }
 
-/*header*/
-header{
-    background-color: darkgrey;
-    margin-top: 0px;
-    margin-bottom: 1%;
-    width: 100%;
-    min-height: 20px;
+main { flex: 1; }
+h1 { text-align: center; }
+img { max-width: 100%; height: auto; }
 
+/* header */
+header {
+  background-color: darkgrey;
+  margin-bottom: 1%;
 }
 
 .navbar {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  padding: 12px 24px;
+  gap: 8px;
+  padding: 12px 16px;
 }
 
 .brand {
@@ -57,40 +38,33 @@ header{
 .logo {
   height: 42px;
   width: auto;
-
 }
-
 
 .site-title {
   font-size: 1.2rem;
   font-weight: bold;
 }
-.nav{
+
+.nav {
   display: flex;
   align-items: center;
   gap: 12px;
 }
-/*footer */
-footer{
-    background-color: darkgrey;
-    width: 100%;
-    text-align: center;
-}
 
-.productCard{
+/* footer */
+footer {
+  background-color: darkgrey;
   text-align: center;
 }
-.contactForm{
+
+/* pages */
+.aboutUs { text-align: center; }
+.productCard { text-align: center; }
+
+.contactForm {
   max-width: 500px;
-  padding: 0 16px;
   width: 100%;
-
+  padding: 0 16px;
+  margin: 0 auto;
+  text-align: center;
 }
-
-img { max-width: 100%; height: auto; }
-
-.navbar { flex-wrap: wrap; gap: 8px; padding: 12px 16px; }
-.nav-tabs { flex-wrap: wrap; }
-
-
-
